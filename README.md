@@ -1,0 +1,2 @@
+# magazine
+news and blog
